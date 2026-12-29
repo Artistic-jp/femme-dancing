@@ -23,13 +23,22 @@ class FemmeViewProvider implements vscode.WebviewViewProvider {
     const cryingUri = webviewView.webview.asWebviewUri(
       vscode.Uri.joinPath(this._extensionUri, 'media', 'crying.gif')
     );
-webviewView.webview.html = `
+const sadUri = webviewView.webview.asWebviewUri(
+      vscode.Uri.joinPath(this._extensionUri, 'media', 'sad.gif')
+    );
+const larpUri = webviewView.webview.asWebviewUri(
+      vscode.Uri.joinPath(this._extensionUri, 'media', 'larp.gif')
+    );
+
+
+
+    webviewView.webview.html = `
       <!DOCTYPE html>
       <html lang="en" style="width:100%; height:100%; margin:0; padding:0;">
       <body style="width:100%; height:100%; margin:0; padding:0; display:flex; justify-content:center; align-items:center; overflow:hidden; background:transparent;">
         <img id="femme" src="${happyUri}" style="width:100%; height:100%; object-fit:contain; cursor:pointer;" title="Click to switch animation" />
         <script>
-          const gifs = ["${happyUri}", "${cryingUri}"];
+          const gifs = ["${happyUri}", "${cryingUri}", "${sadUri}", "${larpUri}"];
           let current = 0;
           const img = document.getElementById('femme');
 
