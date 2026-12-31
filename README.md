@@ -1,12 +1,13 @@
 # Femme Dancing — VS Code Extension
 
 Adds a dancing Femme widget to the bottom of your VS Code **Explorer** sidebar. Click on her to switch animations, and drag the sidebar divider up or down to resize her.
-
+<img width="339" height="218" alt="image" src="https://github.com/user-attachments/assets/ea27316e-15a9-4ed3-be0f-7dd48579940d" />
 ---
 
 ## Features
+
 - Lives cleanly in the **Explorer** sidebar (below Outline and Timeline).
-- **Left-click** the animation to toggle between states (`happy` / `crying`).
+- **Left-click** the animation to toggle between states 4 GIFs.
 - **Dynamic scaling** — drag the panel bar up or down to make her bigger or smaller.
 
 ---
